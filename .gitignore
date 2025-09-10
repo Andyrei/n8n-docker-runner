@@ -1,0 +1,6 @@
+# sensible informations to ignore
+.env
+.env.*
+!.env.example
+ngrok/ngrok.yaml
+logs/*.log

@@ -1,0 +1,7 @@
+version: 2
+authtoken: ""
+tunnels:
+  custom-domain-tunnel:
+    proto: http
+    addr: n8n:5678
+    hostname: "" # e.g. mydomain.com or subdomain.mydomain.com
